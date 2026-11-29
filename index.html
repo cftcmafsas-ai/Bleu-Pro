@@ -160,15 +160,13 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
   <a href="#contact">Contact</a>
 </nav>
 
-<section class="hero-main" id="accueil" aria-labelledby="accueil-titre">
-  <div class="hero-content">
-    <div class="hero-copy">
-      <p class="gopro-eyebrow">VOTRE ESPACE DE PROJETS</p>
-      <h2 class="hero-quote" id="accueil-titre">Des idées qui prennent vie.</h2>
-      <div class="quote-underline" aria-hidden="true"></div>
-      <p class="hero-description">Go Pro rassemble mes projets de créativité et mes univers numériques : des idées, des outils et des expériences imaginés pour organiser, simplifier et faire découvrir de nouvelles possibilités.</p>
-      <a class="hero-learn" href="#nuage">Découvrir le projet phare <span aria-hidden="true">→</span></a>
-    </div>
+<section id="accueil" class="gopro-intro" aria-labelledby="accueil-titre">
+  <div class="gopro-intro-inner">
+    <p class="gopro-intro-kicker">VOTRE ESPACE DE PROJETS</p>
+    <h2 id="accueil-titre">Des idées qui prennent vie.</h2>
+    <span class="gopro-intro-line" aria-hidden="true"></span>
+    <p>Go Pro rassemble mes projets de créativité et mes univers numériques : des idées, des outils et des expériences imaginés pour organiser, simplifier et faire découvrir de nouvelles possibilités.</p>
+    <a href="#nuage">Découvrir le projet phare <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
@@ -256,9 +254,17 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
   </div>
 </section>
 
-<section id="contact" class="contact-section"><h2>Contact</h2><p class="sub">Pour toute question ou pour découvrir les projets Go Pro.</p><div class="box">
-<p style="margin-top:0"><a class="btn" href="mailto:rodolphertorres@outlook.fr">E-mail</a> <a class="btn" href="https://wa.me/33769737356">WhatsApp</a></p>
-<p class="sub" style="margin-bottom:0">rodolphertorres@outlook.fr<br>+33 7 69 73 73 56 (WhatsApp uniquement)</p></div></section>
+<section id="contact" class="gopro-contact">
+  <h2>Contact</h2>
+  <p class="gopro-contact-intro">Pour toute question ou pour découvrir les projets Go Pro.</p>
+  <div class="gopro-contact-panel">
+    <div class="gopro-contact-actions">
+      <a class="gopro-contact-action" href="mailto:rodolphertorres@outlook.fr">Envoyer un e-mail</a>
+      <a class="gopro-contact-action" href="https://wa.me/33769737356" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+    </div>
+    <p class="gopro-contact-details">rodolphertorres@outlook.fr<br>+33 7 69 73 73 56 <span>(WhatsApp uniquement)</span></p>
+  </div>
+</section>
 
 <button class="account-fab" id="account-toggle" type="button" aria-label="Ouvrir mon espace et mes couleurs"><span>✦</span>Mon espace</button><div class="modal" id="account-modal" aria-hidden="true"><div class="modal-backdrop" data-close-account></div><div class="modal-card" role="dialog" aria-label="Mon espace"><button class="modal-close" type="button" data-close-account aria-label="Fermer">×</button><h2>Mon espace</h2><div id="auth-form"><div class="field"><label for="email">E-mail</label><input id="email" type="email" autocomplete="email" placeholder="ton@email.com"></div><div class="field"><label for="password">Mot de passe</label><input id="password" type="password" autocomplete="current-password" placeholder="Mot de passe"></div><div class="actions"><button id="sign-in" type="button">Se connecter</button><button id="sign-up" type="button">Créer un compte</button></div><p id="auth-status" class="system-status" role="status"></p></div><div id="user-panel" hidden><p id="user-email"></p><div class="actions"><button id="sign-out" type="button">Se déconnecter</button></div></div></div></div>
 <script>
@@ -502,6 +508,90 @@ html body section#contact.contact-section .box .sub{opacity:1!important}
   #nuage .cloud-sphere-art .orbit-mini{animation:orbit-turn 38s linear infinite!important}
   #nuage .cloud-sphere-art .orbit-ring-one{animation:orbit-turn 72s linear infinite!important}
   #nuage .cloud-sphere-art .orbit-ring-two{animation:orbit-turn-reverse 58s linear infinite!important}
+}
+</style>
+
+
+<style id="gopro-clean-intro-contact">
+/* Présentation d'accueil épurée : on retire l'ancien grand cadre et on garde son contenu */
+html body #accueil.gopro-intro{
+  display:block!important;width:100%!important;max-width:none!important;
+  margin:0!important;padding:clamp(54px,8vw,88px) 22px!important;
+  background:radial-gradient(ellipse at 18% 25%,rgba(0,194,255,.14),transparent 38%),linear-gradient(120deg,#050b19 0%,#091a32 58%,#10123b 100%)!important;
+  border:0!important;border-radius:0!important;box-shadow:none!important;
+  color:#f7f9ff!important;text-align:center!important
+}
+html body #accueil.gopro-intro .gopro-intro-inner{
+  width:min(900px,100%)!important;margin:0 auto!important;padding:0!important;
+  background:transparent!important;border:0!important;box-shadow:none!important
+}
+html body #accueil.gopro-intro .gopro-intro-kicker{
+  margin:0 0 14px!important;color:#69e8ff!important;
+  font-size:11px!important;font-weight:850!important;letter-spacing:2.5px!important
+}
+html body #accueil.gopro-intro h2{
+  margin:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+  font:800 clamp(34px,6vw,58px)/1.1 Inter,system-ui,sans-serif!important;
+  text-shadow:0 0 22px rgba(32,216,255,.2)!important
+}
+html body #accueil.gopro-intro .gopro-intro-line{
+  display:block!important;width:76px!important;height:3px!important;margin:20px auto!important;
+  border-radius:9px!important;background:linear-gradient(90deg,#20d8ff,#b46bff,#ff78c9)!important
+}
+html body #accueil.gopro-intro p:not(.gopro-intro-kicker){
+  max-width:720px!important;margin:0 auto 24px!important;
+  color:#dce7f8!important;-webkit-text-fill-color:#dce7f8!important;
+  font-size:clamp(15px,2vw,18px)!important;line-height:1.75!important
+}
+html body #accueil.gopro-intro a{
+  display:inline-flex!important;align-items:center!important;gap:10px!important;
+  padding:12px 21px!important;border:1px solid #9a8bff!important;border-radius:999px!important;
+  background:linear-gradient(110deg,#25205d,#58318b 60%,#913c91)!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;text-decoration:none!important;
+  font-weight:750!important;box-shadow:0 0 20px rgba(151,95,255,.2)!important
+}
+/* Contact reconstruit avec des classes propres, sans les anciens .box et .btn */
+html body #contact.gopro-contact{
+  display:block!important;max-width:820px!important;margin:38px auto!important;
+  padding:34px 20px!important;text-align:center!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  color:#f7f5ff!important
+}
+html body #contact.gopro-contact h2{
+  margin:0 0 8px!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+  font:800 30px/1.2 Inter,system-ui,sans-serif!important
+}
+html body #contact.gopro-contact .gopro-contact-intro{
+  margin:0 0 22px!important;color:#d4def2!important;-webkit-text-fill-color:#d4def2!important
+}
+html body #contact.gopro-contact .gopro-contact-panel{
+  padding:26px 20px!important;border-radius:22px!important;
+  background:linear-gradient(145deg,#09172d 0%,#111638 58%,#21153f 100%)!important;
+  border:1px solid rgba(164,132,255,.58)!important;
+  box-shadow:0 18px 42px rgba(0,0,0,.38)!important
+}
+html body #contact.gopro-contact .gopro-contact-actions{
+  display:flex!important;justify-content:center!important;flex-wrap:wrap!important;gap:12px!important
+}
+html body #contact.gopro-contact a.gopro-contact-action{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-width:190px!important;padding:14px 20px!important;border-radius:999px!important;
+  background:linear-gradient(110deg,#42247e,#753b9c 58%,#b84491)!important;
+  border:1px solid #d5a4ff!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+  text-decoration:none!important;font-weight:800!important;
+  box-shadow:0 0 20px rgba(183,91,255,.2)!important
+}
+html body #contact.gopro-contact .gopro-contact-details{
+  margin:20px 0 0!important;color:#f5edff!important;-webkit-text-fill-color:#f5edff!important;
+  font-size:15px!important;line-height:1.8!important
+}
+html body #contact.gopro-contact .gopro-contact-details span{
+  color:#c9bce9!important;-webkit-text-fill-color:#c9bce9!important
+}
+@media(max-width:600px){
+ html body #contact.gopro-contact{padding:26px 14px!important}
+ html body #contact.gopro-contact .gopro-contact-panel{padding:20px 14px!important}
+ html body #contact.gopro-contact a.gopro-contact-action{width:100%!important}
 }
 </style>
 
