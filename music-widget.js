@@ -42,7 +42,7 @@
     if(logo){
       logo.alt="Logo R — Rodolphe Torres Tirado";
       logo.classList.add("bp-brand-logo");
-      /* Le logo fourni dans les fichiers BLEU PRO est conservé tel quel. */
+      /* Le logo fourni dans les fichiers Go Pro est conservé tel quel. */
     }
 
     var opener=document.createElement("button");
