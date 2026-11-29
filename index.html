@@ -149,7 +149,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
   </a>
   <div class="brand-heading">
     <h1>Go Pro</h1>
-    <p>Rodolphe Torres Tirado</p>
+    <p>Vous aide à créer votre vie professionnelle.</p>
   </div>
   <img class="brand-lotus" src="./Rodolphe%20Torres%20Tirado.jpeg" alt="Signature Rodolphe Torres Tirado">
 </header>
@@ -163,7 +163,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
 <section class="hero-main" id="accueil" aria-labelledby="accueil-titre">
   <div class="hero-content">
     <div class="hero-copy">
-      <p class="gopro-eyebrow">GO PRO · PROJETS CRÉATIFS</p>
+      <p class="gopro-eyebrow">VOTRE ESPACE DE PROJETS</p>
       <h2 class="hero-quote" id="accueil-titre">Des idées qui prennent vie.</h2>
       <div class="quote-underline" aria-hidden="true"></div>
       <p class="hero-description">Go Pro rassemble mes projets de créativité et mes univers numériques : des idées, des outils et des expériences imaginés pour organiser, simplifier et faire découvrir de nouvelles possibilités.</p>
@@ -176,15 +176,41 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
   <div class="project-copy">
     <p class="project-kicker">LE PROJET PHARE</p>
     <h2 id="nuage-title">Mon Nuage</h2>
-    <p class="project-description">Un espace personnel pour retrouver, organiser et conserver vos fichiers, vos photos et vos documents en toute sérénité. Créez vos collections, gérez vos contacts et retrouvez facilement ce qui compte.</p>
+    <p class="project-description">Mon Nuage est votre espace numérique personnel : un endroit unique pour centraliser vos fichiers, vos photos et vos documents, créer des collections, retrouver vos contacts et organiser simplement tout ce qui compte pour vous. Tout est réuni dans un espace clair, pratique et accessible depuis vos appareils.</p>
     <div class="project-tags" aria-label="Fonctionnalités de Mon Nuage">
-      <span>Fichiers & documents</span><span>Collections</span><span>Contacts & photos</span><span>Recherche</span><span>Organisation</span>
+      <span>Vos fichiers</span><span>Vos photos</span><span>Vos documents</span><span>Vos collections</span><span>Vos contacts</span>
     </div>
     <a class="project-link" href="https://mon-nuage.rodolphetorrestirado.com/" target="_blank" rel="noopener">Découvrir Mon Nuage <span aria-hidden="true">↗</span></a>
   </div>
-  <a class="cloud-visual" href="https://mon-nuage.rodolphetorrestirado.com/" target="_blank" rel="noopener" aria-label="Découvrir Mon Nuage">
-    <img src="./Nuage.JPG" alt="Visuel du projet Mon Nuage">
-    <span class="cloud-visual-label"><i aria-hidden="true"></i> MON NUAGE · ESPACE PERSONNEL</span>
+  <a class="cloud-visual cloud-sphere-visual" href="https://mon-nuage.rodolphetorrestirado.com/" target="_blank" rel="noopener" aria-label="Découvrir Mon Nuage et ses sept univers">
+    <svg class="cloud-sphere-art" viewBox="0 0 700 440" role="img" aria-label="Une grande sphère centrale entourée de sept petites sphères">
+      <defs>
+        <radialGradient id="orbCore" cx="32%" cy="24%" r="76%"><stop offset="0" stop-color="#f8ffff"/><stop offset=".18" stop-color="#8cf6ff"/><stop offset=".48" stop-color="#327dff"/><stop offset=".78" stop-color="#3925a8"/><stop offset="1" stop-color="#100c38"/></radialGradient>
+        <radialGradient id="orbA" cx="30%" cy="25%"><stop stop-color="#fff"/><stop offset=".25" stop-color="#b9faff"/><stop offset=".7" stop-color="#24b8ff"/><stop offset="1" stop-color="#1742a5"/></radialGradient>
+        <radialGradient id="orbB" cx="30%" cy="25%"><stop stop-color="#fff"/><stop offset=".28" stop-color="#ffd4ff"/><stop offset=".72" stop-color="#bc52ff"/><stop offset="1" stop-color="#4a167f"/></radialGradient>
+        <radialGradient id="orbC" cx="30%" cy="25%"><stop stop-color="#fff"/><stop offset=".28" stop-color="#bfffe8"/><stop offset=".72" stop-color="#18d5b1"/><stop offset="1" stop-color="#075c71"/></radialGradient>
+        <filter id="orbGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <ellipse cx="350" cy="220" rx="270" ry="152" fill="none" stroke="#62eaff" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="4 10" transform="rotate(-16 350 220)"/>
+      <ellipse cx="350" cy="220" rx="220" ry="178" fill="none" stroke="#cf73ff" stroke-opacity=".34" stroke-width="1.5" stroke-dasharray="3 12" transform="rotate(32 350 220)"/>
+      <g class="orbit-mini" filter="url(#orbGlow)">
+        <circle cx="350" cy="48" r="32" fill="url(#orbA)"/><circle cx="520" cy="105" r="27" fill="url(#orbB)"/>
+        <circle cx="566" cy="250" r="31" fill="url(#orbC)"/><circle cx="440" cy="378" r="26" fill="url(#orbA)"/>
+        <circle cx="260" cy="378" r="30" fill="url(#orbB)"/><circle cx="134" cy="250" r="27" fill="url(#orbA)"/>
+        <circle cx="180" cy="105" r="31" fill="url(#orbC)"/>
+      </g>
+      <g filter="url(#orbGlow)">
+        <circle cx="350" cy="220" r="112" fill="url(#orbCore)" stroke="#bafaff" stroke-opacity=".8" stroke-width="2"/>
+        <ellipse cx="315" cy="175" rx="45" ry="23" fill="#fff" opacity=".18" transform="rotate(-28 315 175)"/>
+        <path d="M265 248 Q350 305 435 245" fill="none" stroke="#b7faff" stroke-opacity=".48" stroke-width="3"/>
+        <circle cx="350" cy="220" r="126" fill="none" stroke="#55eaff" stroke-opacity=".5" stroke-width="2"/>
+      </g>
+      <g fill="#eafcff" font-family="system-ui,sans-serif" text-anchor="middle">
+        <text x="350" y="215" font-size="23" font-weight="800" letter-spacing="2">MON</text><text x="350" y="244" font-size="25" font-weight="900" letter-spacing="2">NUAGE</text>
+      </g>
+      <g fill="#b9eaff" opacity=".85"><circle cx="78" cy="82" r="2"/><circle cx="614" cy="70" r="2.5"/><circle cx="630" cy="330" r="2"/><circle cx="90" cy="345" r="2.5"/><circle cx="350" cy="420" r="2"/></g>
+    </svg>
+    <span class="cloud-visual-label"><i aria-hidden="true"></i> UN ESPACE · SEPT UNIVERS À ORGANISER</span>
   </a>
 </section>
 
@@ -208,7 +234,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
 
     <div class="mg-preview" aria-label="Aperçu de Ma Gestion">
       <div class="mg-preview-top"><span></span><b>Ma Gestion</b><span></span></div>
-      <div class="mock" aria-hidden="true">
+      <a class="mg-original-visual" href="https://ma-gestion-web.rodolphetorrestirado.com/" target="_blank" rel="noopener" aria-label="Voir Ma Gestion Web"><img src="https://raw.githubusercontent.com/cftcmafsas-ai/Ma-Gestion-Web/main/Image%20dynamique%20ma%20gestion%20web.GIF" alt="Aperçu animé original de Ma Gestion Web"></a><div class="mock mg-mock" aria-hidden="true" hidden>
         <div class="ms"><span>Facturé<br><b>— €</b></span><span>À encaisser<br><b>— €</b></span><span>Frais du mois<br><b>— €</b></span></div>
         <div class="mg">
           <span>🎯<br>Prospection</span><span>👤<br>Contacts</span><span>🏢<br>Comptes</span>
@@ -217,7 +243,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
           <span>💶<br>Factures</span><span>🧑‍💼<br>Bulletins</span><span>📁<br>Documents</span>
         </div>
       </div>
-      <p class="mg-preview-note">Un espace de travail organisé, avec ses modules réunis au même endroit.</p>
+      <p class="mg-preview-note">Retrouvez vos outils professionnels dans une interface unique et animée.</p>
     </div>
 
     <article class="mg-module" style="grid-column:1;grid-row:3"><span>📊</span><b>Rapports</b><small>Comptes rendus</small></article>
@@ -321,4 +347,41 @@ footer{color:#8ebbd2!important;background:#06182d!important;border-top:1px solid
 @media(max-width:600px){.brand-header{min-height:82px!important;grid-template-columns:66px minmax(0,1fr) 54px!important;gap:10px!important;padding:8px 12px!important}.brand-mark{width:64px!important;height:62px!important}.brand-mark img{max-width:64px!important;max-height:62px!important}.brand-lotus{width:48px!important;height:48px!important}.brand-heading h1{font-size:23px!important}.brand-heading p{font-size:12px!important}.site-nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.site-nav a{white-space:nowrap}.hero-main{padding:54px 17px!important}.project-section{margin:20px 12px!important;padding:20px 16px!important;border-radius:22px!important}.mg-orbit{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.mg-module{min-height:90px;padding:10px 7px}.mg-module b{font-size:12px}.mg-module small{font-size:10px}.mg-preview{grid-column:1/-1!important}.mg-preview .mock .ms span,.mg-preview .mock .mg span{font-size:9px}.mg-preview .mock .mg span{font-size:8px}.contact-section{padding:20px 14px 36px!important}}
 @media(prefers-reduced-motion:reduce){.brand-mark,.brand-lotus{animation:none!important}.mg-module,.cloud-visual img{transition:none!important}}
 </style>
-</body></html>
+<style id="gopro-dynamic-dark-v2">
+:root{--site-bg:#050b1b;--site-card:#0b1530;--site-text:#f2f6ff;--site-muted:#b8c5e5;--site-accent:#36e4ff;--site-border:#334b83}
+html,body{background:radial-gradient(ellipse at 12% 0%,rgba(0,197,255,.2),transparent 35%),radial-gradient(ellipse at 88% 18%,rgba(177,55,255,.2),transparent 38%),linear-gradient(145deg,#050918 0%,#10123b 48%,#07182c 100%)!important;color:#f2f6ff!important}
+.brand-header{background:linear-gradient(110deg,#050918,#10143c 52%,#102d4b)!important;border-bottom:1px solid rgba(89,224,255,.5)!important}
+.brand-heading h1{background:linear-gradient(95deg,#f8fdff,#7cecff 42%,#c88cff 78%,#ff91cf);background-clip:text;-webkit-background-clip:text;color:transparent!important;text-shadow:none!important}
+.brand-heading p{color:#d2c8ff!important}
+.site-nav{background:rgba(5,8,25,.96)!important;border-color:rgba(99,202,255,.28)!important}
+.site-nav a{background:linear-gradient(115deg,#101d47,#25205c 55%,#143a58)!important;border-color:#4856a1!important;color:#f3f5ff!important}
+.hero-main{background:radial-gradient(ellipse at 20% 20%,rgba(28,219,255,.18),transparent 36%),radial-gradient(ellipse at 80% 75%,rgba(206,65,255,.2),transparent 40%),linear-gradient(120deg,#080d25,#151343 52%,#082d46)!important;border-color:rgba(109,196,255,.32)!important}
+.hero-description,.project-description{color:#d1dcf5!important}
+.project-section{background:radial-gradient(ellipse at 92% 0%,rgba(177,70,255,.14),transparent 40%),linear-gradient(145deg,rgba(13,22,55,.98),rgba(7,22,42,.98) 58%,rgba(20,16,57,.98))!important;border-color:rgba(99,205,255,.35)!important;box-shadow:0 22px 65px rgba(0,0,0,.4),inset 0 1px rgba(255,255,255,.08)!important}
+.project-copy h2,.mg-module-heading h3{color:#f4f7ff!important}
+.project-kicker,.gopro-eyebrow{color:#83f0ff!important}
+.project-tags span{background:linear-gradient(120deg,#121d48,#2b1d58)!important;border-color:#6454a8!important;color:#e4eaff!important}
+.hero-learn,.project-link,.btn,button,.space-btn,.duo-btn,.actions button{background:linear-gradient(105deg,#087fae,#1bd9ed 45%,#9661ff 78%,#e35bb6)!important;color:#fff!important;border:1px solid rgba(192,244,255,.55)!important;box-shadow:0 0 22px rgba(53,214,255,.2),0 0 30px rgba(188,83,255,.12)!important}
+.cloud-visual{min-height:320px;background:radial-gradient(ellipse at 50% 42%,#1d2868,#080d27 70%)!important;border:1px solid rgba(112,223,255,.55)!important;box-shadow:0 0 38px rgba(48,198,255,.2),0 0 48px rgba(188,72,255,.14)!important}
+.cloud-sphere-visual{display:flex;align-items:center;justify-content:center;overflow:hidden;padding:10px}
+.cloud-sphere-art{width:100%;height:auto;max-height:420px;overflow:visible}
+.orbit-mini{transform-origin:350px 220px;animation:orbit-turn 38s linear infinite}
+.cloud-visual-label{color:#f6f3ff!important}
+.mg-preview{background:radial-gradient(ellipse at 50% 0%,rgba(58,220,255,.18),transparent 62%),linear-gradient(145deg,#0a1430,#171344)!important;border-color:#7560d8!important}
+.mg-preview .mock{background:#070e25!important;border-color:#4c65ae!important}
+.mg-preview .mock .ms span,.mg-preview .mock .mg span{background:linear-gradient(145deg,#111e43,#20194c)!important;border-color:#4b5e9d!important;color:#e8f4ff!important}
+.mg-original-visual{display:block;width:100%;max-width:620px;margin:6px auto 10px;overflow:hidden;border:1px solid rgba(118,228,255,.58);border-radius:18px;background:#070e25;box-shadow:0 0 26px rgba(51,210,255,.18),0 12px 30px rgba(0,0,0,.3)}
+.mg-original-visual img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;background:#070e25}
+.mg-preview-note{color:#c3d6f7!important}
+.mg-module{background:linear-gradient(145deg,#101b42,#21174b 62%,#0b2b48)!important;border-color:#4b5ca1!important}
+.mg-module small{color:#b6c8ec!important}
+.contact-section .box,.box,.modal-card,.spaces-card,.c{background:linear-gradient(145deg,#0b1530,#15133d)!important;border-color:#3e518c!important;color:#f2f6ff!important}
+.contact-section .sub,.sub{color:#c0cceb!important}
+footer{background:#050918!important;color:#9eacd2!important;border-color:#34477c!important}
+input,textarea,select,.field input{background:#080f27!important;color:#f2f6ff!important;border-color:#43588f!important}
+@keyframes orbit-turn{to{transform:rotate(360deg)}}
+@keyframes sphere-breathe{0%,100%{filter:drop-shadow(0 0 12px rgba(67,216,255,.24))}50%{filter:drop-shadow(0 0 24px rgba(197,94,255,.38))}}
+.cloud-sphere-art{animation:sphere-breathe 5s ease-in-out infinite}
+@media(max-width:850px){.cloud-visual{min-height:260px}.mg-original-visual img{max-height:240px}}
+@media(prefers-reduced-motion:reduce){.orbit-mini,.cloud-sphere-art{animation:none!important}}
+</style></body></html>
