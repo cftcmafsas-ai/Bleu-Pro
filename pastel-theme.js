@@ -161,6 +161,7 @@
 
   /* Même sélecteur d’ambiance que Guérisseur de l’Âme, avec le bleu BLEU PRO par défaut. */
   var palettes=[
+    {id:"glacier-neon",name:"Bleu glacier électrique néon",bg:"#06182d",card:"#0b2745",text:"#eaf8ff",muted:"#a6cde2",accent:"#20d8ff",soft:"#103a5c",border:"#17618a"},
     {id:"bleu",name:"Bleu d’origine",bg:"#edf7ff",card:"#fafdff",text:"#10377f",muted:"#45658f",accent:"#8fc9f2",soft:"#e4f2ff",border:"#c6def4"},
     {id:"corail",name:"Corail",bg:"#fff6f1",card:"#fffdfb",text:"#704b43",muted:"#a17b70",accent:"#efb19d",soft:"#fbe4da",border:"#f3ddd4"},
     {id:"perle",name:"Gris perle",bg:"#f8f8fa",card:"#fefefe",text:"#55575f",muted:"#85878f",accent:"#dcdde3",soft:"#eeeef2",border:"#e8e8ec"},
@@ -170,7 +171,7 @@
     {id:"peche",name:"Pêche",bg:"#fff9f5",card:"#fffdfb",text:"#76584a",muted:"#a08070",accent:"#f7dbca",soft:"#fceee6",border:"#f6ebe4"},
     {id:"vanille",name:"Jaune vanille",bg:"#fffdf4",card:"#fffef8",text:"#6b6245",muted:"#958a68",accent:"#f5ebc6",soft:"#faf5e1",border:"#f3eedd"}
   ];
-  var themeKey="bleu-pro-theme-v1",current="bleu";
+  var themeKey="bleu-pro-theme-v2",current="glacier-neon";
   try{current=localStorage.getItem(themeKey)||"bleu";}catch(e){}
   style.textContent += `
     body{background:var(--site-bg)!important;color:var(--site-text)!important}
