@@ -37,7 +37,7 @@
         modal.querySelectorAll('[data-close-account]').forEach(function(b){b.addEventListener('click',function(){toggle.focus();});});
       }
     }
-    var style=document.createElement('style');style.id='bleupro-gestion-portal';
+    var style=document.createElement('style');style.id='gopro-gestion-portal';
     style.textContent='.bp-access-card{text-align:center}.bp-portal-links{display:flex;flex-direction:column;gap:12px;margin:24px 0}.bp-portal-links .btn{display:block;text-align:center;font-size:15px;padding:12px 16px}.bp-portal-links p{margin:0;text-align:center;font-size:14px}.bp-portal-links .bp-signup{background:var(--site-soft,var(--p1))!important}.modal-card .sub{font-size:13px;line-height:1.5}.modal-card #bp-espace-title{padding-right:32px}';
     document.head.appendChild(style);
   }
