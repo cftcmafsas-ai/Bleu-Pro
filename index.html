@@ -441,4 +441,68 @@ html body section#contact.contact-section .box a{color:#fff!important}
   #nuage-title{animation:none!important;transform:none!important;will-change:auto}
 }
 </style>
+
+<style id="gopro-visual-fixes-2026-11-29">
+/* Mon Nuage : rétablir les rotations des petites sphères et des deux anneaux, en sens opposés */
+#nuage .cloud-sphere-art .orbit-mini{
+  transform-origin:350px 220px!important;
+  animation:orbit-turn 38s linear infinite!important;
+}
+#nuage .cloud-sphere-art .orbit-ring-one{
+  transform-origin:350px 220px!important;
+  animation:orbit-turn 72s linear infinite!important;
+}
+#nuage .cloud-sphere-art .orbit-ring-two{
+  transform-origin:350px 220px!important;
+  animation:orbit-turn-reverse 58s linear infinite!important;
+}
+@keyframes orbit-turn-reverse{to{transform:rotate(-360deg)}}
+/* La section immédiatement sous Accueil : fond nuit et textes lisibles */
+html body section#nuage.project-section{
+  background:radial-gradient(ellipse at 82% 12%,rgba(180,74,255,.22),transparent 42%),linear-gradient(145deg,#070d22 0%,#11143a 55%,#071d32 100%)!important;
+  color:#f5f4ff!important;border:1px solid rgba(133,111,255,.5)!important;
+  box-shadow:0 20px 58px rgba(0,0,0,.42)!important
+}
+html body section#nuage .project-copy,
+html body section#nuage .project-description,
+html body section#nuage .project-copy h2{color:#f5f4ff!important}
+html body section#nuage .project-description{color:#dce4ff!important}
+html body section#nuage .project-tags span{
+  background:linear-gradient(135deg,#171b49,#292052)!important;
+  border:1px solid #6656a8!important;color:#f2edff!important
+}
+/* Contact : supprimer les grands aplats blancs et rendre boutons et coordonnées lisibles */
+html body section#contact.contact-section,
+html body section#contact.contact-section .box,
+html body section#contact.contact-section .box p{
+  background:#08152b!important;background-image:linear-gradient(145deg,#09172e,#17183d)!important;
+  color:#f5f7ff!important;border-color:#53619a!important
+}
+html body section#contact.contact-section .box{
+  padding:24px!important;border:1px solid #53619a!important;border-radius:20px!important;
+  box-shadow:0 12px 34px rgba(0,0,0,.32)!important
+}
+html body section#contact.contact-section .box a.btn,
+html body section#contact.contact-section .box a.btn:visited{
+  display:inline-flex!important;align-items:center;justify-content:center;
+  min-width:145px;padding:13px 22px!important;margin:5px!important;
+  background:linear-gradient(110deg,#3b247e,#7635a6 55%,#b83e91)!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+  border:1px solid #d59cff!important;border-radius:999px!important;
+  box-shadow:0 0 18px rgba(177,89,255,.2)!important;text-decoration:none!important
+}
+html body section#contact.contact-section .box p,
+html body section#contact.contact-section .box .sub,
+html body section#contact.contact-section .box a:not(.btn){
+  color:#f0eaff!important;-webkit-text-fill-color:#f0eaff!important
+}
+html body section#contact.contact-section .box .sub{opacity:1!important}
+@media(prefers-reduced-motion:reduce){
+  /* Les animations de Mon Nuage restent actives même si la réduction de mouvement est activée. */
+  #nuage .cloud-sphere-art .orbit-mini{animation:orbit-turn 38s linear infinite!important}
+  #nuage .cloud-sphere-art .orbit-ring-one{animation:orbit-turn 72s linear infinite!important}
+  #nuage .cloud-sphere-art .orbit-ring-two{animation:orbit-turn-reverse 58s linear infinite!important}
+}
+</style>
+
 </body></html>
