@@ -175,7 +175,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
 <section id="nuage" class="project-section cloud-project" aria-labelledby="nuage-title">
   <div class="project-copy">
     <p class="project-kicker">LE PROJET PHARE</p>
-    <h2 id="nuage-title">Mon Nuage</h2>
+    <h2 id="nuage-title" aria-label="Mon Nuage"><span class="nuage-letter nuage-violet">M</span><span class="nuage-letter nuage-rose">o</span><span class="nuage-letter nuage-violet">n</span><span class="nuage-letter nuage-rose nuage-space"> </span><span class="nuage-letter nuage-violet">N</span><span class="nuage-letter nuage-rose">u</span><span class="nuage-letter nuage-violet">a</span><span class="nuage-letter nuage-rose">g</span><span class="nuage-letter nuage-violet">e</span></h2>
     <p class="project-description">Mon Nuage est votre espace numérique personnel : un endroit unique pour centraliser vos fichiers, vos photos et vos documents, créer des collections, retrouver vos contacts et organiser simplement tout ce qui compte pour vous. Tout est réuni dans un espace clair, pratique et accessible depuis vos appareils.</p>
     <div class="project-tags" aria-label="Fonctionnalités de Mon Nuage">
       <span>Vos fichiers</span><span>Vos photos</span><span>Vos documents</span><span>Vos collections</span><span>Vos contacts</span>
@@ -386,44 +386,61 @@ input,textarea,select,.field input{background:#080f27!important;color:#f2f6ff!im
 @media(prefers-reduced-motion:reduce){.orbit-mini,.cloud-sphere-art{animation:none!important}}
 </style>
 <style id="gopro-requested-local-adjustments">
-/* Cadre d'accueil : fond GoPro sombre, sans toucher au logo */
-.hero-main{background:linear-gradient(135deg,#030b18 0%,#071a32 58%,#0a2b49 100%)!important;border-bottom:1px solid #18577f!important}
-.hero-quote{color:#f4f9ff!important}
-.hero-description{color:#d5e5f2!important}
-/* Mon Nuage : seule la grosse sphère change de couleur ; les deux orbites tournent en sens inverse */
-.orbit-ring{transform-box:view-box;transform-origin:350px 220px}
-.orbit-ring-one{animation:orbit-ring-forward 34s linear infinite}
-.orbit-ring-two{animation:orbit-ring-reverse 48s linear infinite}
-@keyframes orbit-ring-forward{to{transform:rotate(360deg)}}
-@keyframes orbit-ring-reverse{to{transform:rotate(-360deg)}}
-/* Ma Gestion Web : cadre ajusté au contour réel de l'image */
-.mg-original-visual{width:fit-content!important;max-width:100%!important;padding:0!important;border-radius:12px!important}
-.mg-original-visual img{width:auto!important;max-width:100%!important;height:auto!important;max-height:300px!important;object-fit:contain!important}
-/* Les modules remontent en arc doux pour occuper l'espace autour de l'aperçu */
-.mg-module{animation:mg-module-arc 5.2s ease-in-out infinite;will-change:transform}
-.mg-module:nth-of-type(1){animation-delay:-.1s}
-.mg-module:nth-of-type(2){animation-delay:-.35s}
-.mg-module:nth-of-type(3){animation-delay:-.6s}
-.mg-module:nth-of-type(4){animation-delay:-.85s}
-.mg-module:nth-of-type(5){animation-delay:-1.1s}
-.mg-module:nth-of-type(6){animation-delay:-1.35s}
-.mg-module:nth-of-type(7){animation-delay:-1.6s}
-.mg-module:nth-of-type(8){animation-delay:-1.85s}
-.mg-module:nth-of-type(9){animation-delay:-2.1s}
-.mg-module:nth-of-type(10){animation-delay:-2.35s}
-.mg-module:nth-of-type(11){animation-delay:-2.6s}
-.mg-module:nth-of-type(12){animation-delay:-2.85s}
-.mg-module:nth-of-type(13){animation-delay:-3.1s}
-.mg-module:nth-of-type(14){animation-delay:-3.35s}
-@keyframes mg-module-arc{0%,100%{transform:translate(0,0)}25%{transform:translate(-5px,-10px)}50%{transform:translate(0,-21px)}75%{transform:translate(5px,-10px)}}
-/* Contact : fond foncé GoPro et textes contrastés */
-#contact.contact-section{background:linear-gradient(145deg,#050b1b,#10143b 58%,#07182c)!important;border:1px solid rgba(89,224,255,.28)!important;border-radius:24px!important}
-#contact.contact-section h2{color:#f5f8ff!important}
-#contact.contact-section .sub,#contact.contact-section p{color:#d9e4f6!important}
-#contact.contact-section .box{background:linear-gradient(145deg,#0b1530,#15133d)!important;border:1px solid #52619a!important;color:#f5f8ff!important}
-#contact.contact-section .box a{color:#fff!important}
+/* Cadre blanc sous le logo : appliquer réellement le fond sombre GoPro au cadre */
+html body #accueil.hero-main{
+  background:#061426!important;
+  background-image:radial-gradient(ellipse at 18% 18%,rgba(0,174,230,.16),transparent 42%),linear-gradient(135deg,#030b18 0%,#071a32 58%,#0a2b49 100%)!important;
+  color:#f4f9ff!important;border-bottom:1px solid #18577f!important
+}
+html body #accueil.hero-main .hero-content,
+html body #accueil.hero-main .hero-copy{
+  background:transparent!important;background-color:transparent!important;
+  color:#f4f9ff!important
+}
+html body #accueil.hero-main .hero-quote{color:#f4f9ff!important}
+html body #accueil.hero-main .hero-description{color:#d5e5f2!important}
+/* Mon Nuage : ne pas modifier le cercle des petites sphères ; seul l'anneau arrière passe en rose */
+#nuage .orbit-ring-two ellipse{stroke:#ff63c7!important;stroke-opacity:.88!important}
+#nuage .orbit-ring-one ellipse{stroke:#62eaff!important}
+#nuage .orbit-mini{animation:orbit-turn 38s linear infinite}
+/* Le titre Mon Nuage alterne violet/rose et glisse de droite à gauche puis revient */
+#nuage-title{
+  display:inline-flex;align-items:center;white-space:pre;
+  animation:nuage-title-sway 5.5s ease-in-out infinite alternate;
+  will-change:transform
+}
+#nuage-title .nuage-letter{display:inline-block}
+#nuage-title .nuage-violet{
+  color:#bd83ff!important;
+  text-shadow:0 0 15px rgba(177,105,255,.32)
+}
+#nuage-title .nuage-rose{
+  color:#ff78c9!important;
+  text-shadow:0 0 15px rgba(255,91,190,.3)
+}
+#nuage-title .nuage-space{width:.28em}
+@keyframes nuage-title-sway{
+  0%{transform:translateX(22px)}
+  100%{transform:translateX(-22px)}
+}
+/* Cadre Contact : fond foncé explicite et contraste renforcé */
+html body section#contact.contact-section{
+  background-color:#071426!important;
+  background-image:linear-gradient(145deg,#050b18 0%,#101a3c 58%,#08243b 100%)!important;
+  color:#f5f8ff!important;border:1px solid rgba(89,224,255,.38)!important;
+  border-radius:24px!important
+}
+html body section#contact.contact-section h2{color:#f5f8ff!important}
+html body section#contact.contact-section p,
+html body section#contact.contact-section .sub{color:#e0eafa!important}
+html body section#contact.contact-section .box{
+  background:#0c1932!important;
+  background-image:linear-gradient(145deg,#0b1530,#151b3d)!important;
+  border:1px solid #52619a!important;color:#f5f8ff!important
+}
+html body section#contact.contact-section .box a{color:#fff!important}
 @media(prefers-reduced-motion:reduce){
-.orbit-ring-one,.orbit-ring-two,.mg-module{animation:none!important;will-change:auto!important}
+  #nuage-title{animation:none!important;transform:none!important;will-change:auto}
 }
 </style>
 </body></html>
