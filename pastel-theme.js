@@ -159,7 +159,7 @@
 
   if(!style.parentNode)document.head.appendChild(style);
 
-  /* Même sélecteur d’ambiance que Guérisseur de l’Âme, avec le bleu BLEU PRO par défaut. */
+  /* Même sélecteur d’ambiance que Guérisseur de l’Âme, avec le bleu Go Pro par défaut. */
   var palettes=[
     {id:"glacier-neon",name:"Bleu glacier électrique néon",bg:"#06182d",card:"#0b2745",text:"#eaf8ff",muted:"#a6cde2",accent:"#20d8ff",soft:"#103a5c",border:"#17618a"},
     {id:"bleu",name:"Bleu d’origine",bg:"#edf7ff",card:"#fafdff",text:"#10377f",muted:"#45658f",accent:"#8fc9f2",soft:"#e4f2ff",border:"#c6def4"},
@@ -171,7 +171,7 @@
     {id:"peche",name:"Pêche",bg:"#fff9f5",card:"#fffdfb",text:"#76584a",muted:"#a08070",accent:"#f7dbca",soft:"#fceee6",border:"#f6ebe4"},
     {id:"vanille",name:"Jaune vanille",bg:"#fffdf4",card:"#fffef8",text:"#6b6245",muted:"#958a68",accent:"#f5ebc6",soft:"#faf5e1",border:"#f3eedd"}
   ];
-  var themeKey="bleu-pro-theme-v2",current="glacier-neon";
+  var themeKey="gopro-theme-v1",current="glacier-neon";
   try{current=localStorage.getItem(themeKey)||"bleu";}catch(e){}
   style.textContent += `
     body{background:var(--site-bg)!important;color:var(--site-text)!important}
@@ -207,7 +207,7 @@
     #pastel-theme-toggle:hover{transform:translateY(-2px)}
     @media(max-width:520px){#pastel-theme-toggle{right:78px;bottom:82px;width:52px;height:52px}}
 
-    /* Accueil BLEU PRO — harmonisation de présentation sur le modèle Guérisseur de l’Âme */
+    /* Accueil Go Pro — harmonisation de présentation sur le modèle Guérisseur de l’Âme */
     body{background:linear-gradient(180deg,#eaf6ff 0%,#f8fcff 44%,#e9f5ff 100%)!important;color:var(--site-text)!important}
     .brand-header{
       position:relative!important;top:auto!important;z-index:10!important;
@@ -304,7 +304,7 @@
 
 
     /* Synchronisation Cloudflare : inclure les derniers fichiers de navigation et de lecteur. */
-    /* BLEU PRO — en-tête : logo à gauche, identité centrée, lotus à droite. */
+    /* Go Pro — en-tête : logo à gauche, identité centrée, lotus à droite. */
     .brand-header{
       display:grid!important;
       grid-template-columns:minmax(100px,160px) minmax(0,1fr) minmax(100px,160px)!important;
