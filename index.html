@@ -157,6 +157,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
   <a class="active" href="#accueil">Accueil</a>
   <a href="#nuage">Mon Nuage</a>
   <a href="#ma-gestion-web">Ma Gestion Web</a>
+  <a href="#esprit-creatif">Esprit créatif</a>
   <a href="#contact">Contact</a>
 </nav>
 
@@ -251,6 +252,14 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
     <article class="mg-module" style="grid-column:3;grid-row:4"><span>🛋️</span><b>Aménagement</b><small>Projets intérieurs</small></article>
     <article class="mg-module" style="grid-column:4;grid-row:4"><span>🧑‍💼</span><b>Bulletins de paie</b><small>Gestion du personnel</small></article>
     <article class="mg-module" style="grid-column:5;grid-row:4"><span>📁</span><b>Documents & sécurité</b><small>Classement & protection</small></article>
+  </div>
+</section>
+
+<section id="esprit-creatif" class="gopro-creative-section" aria-labelledby="esprit-creatif-title">
+  <div class="gopro-creative-inner">
+    <p class="gopro-creative-eyebrow">UN AUTRE UNIVERS</p>
+    <h2 id="esprit-creatif-title">Esprit créatif</h2>
+    <span aria-hidden="true"></span>
   </div>
 </section>
 
@@ -648,4 +657,37 @@ html body #contact.gopro-contact-clean .gopro-contact-link>b{margin-left:auto;co
 }
 </style>
 
+
+<style id="gopro-dynamic-modules-and-creative">
+/* Modules de présentation : boutons visuels animés, sans action ni navigation */
+html body #ma-gestion-web .mg-orbit .mg-module{
+  position:relative!important;display:flex!important;flex-direction:column!important;
+  align-items:center!important;justify-content:center!important;gap:7px!important;
+  min-height:104px!important;padding:14px 10px!important;text-align:center!important;
+  border:1px solid rgba(112,218,255,.62)!important;border-radius:17px!important;
+  background:linear-gradient(145deg,#10234d 0%,#29205e 58%,#123b58 100%)!important;
+  box-shadow:0 9px 24px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.14)!important;
+  animation:mg-module-float 4.8s ease-in-out infinite!important;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease!important;
+  cursor:default!important;pointer-events:none!important
+}
+html body #ma-gestion-web .mg-orbit .mg-module:nth-of-type(3n){animation-delay:-1.6s!important}
+html body #ma-gestion-web .mg-orbit .mg-module:nth-of-type(3n + 1){animation-delay:-3.2s!important}
+html body #ma-gestion-web .mg-orbit .mg-module>span{font-size:25px!important;line-height:1.1!important;filter:drop-shadow(0 0 8px rgba(87,220,255,.35))}
+html body #ma-gestion-web .mg-orbit .mg-module b{color:#fff!important;font-size:14px!important;font-weight:800!important}
+html body #ma-gestion-web .mg-orbit .mg-module small{color:#c7d9ff!important;font-size:11px!important}
+@keyframes mg-module-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+html body #esprit-creatif.gopro-creative-section{
+  display:block!important;width:100%!important;max-width:none!important;margin:26px 0 0!important;
+  padding:clamp(42px,6vw,66px) 20px!important;text-align:center!important;
+  background:radial-gradient(ellipse at 50% 0%,rgba(106,91,255,.2),transparent 55%),linear-gradient(120deg,#071329,#10143b 58%,#09253b)!important;
+  border-top:1px solid rgba(104,205,255,.25)!important;border-bottom:1px solid rgba(104,205,255,.25)!important
+}
+#gopro-creative-inner{width:min(760px,100%);margin:auto}
+html body #esprit-creatif .gopro-creative-eyebrow{margin:0 0 10px!important;color:#79eaff!important;font-size:11px!important;font-weight:800!important;letter-spacing:3px!important}
+html body #esprit-creatif h2{margin:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font:800 clamp(28px,4vw,38px)/1.2 Inter,system-ui,sans-serif!important}
+html body #esprit-creatif .gopro-creative-inner>span{display:block;width:70px;height:3px;margin:17px auto 0;border-radius:9px;background:linear-gradient(90deg,#28dfff,#9b72ff,#ff78c9)}
+@media(max-width:640px){html body #ma-gestion-web .mg-orbit .mg-module{min-height:88px!important;padding:10px 6px!important}}
+@media(prefers-reduced-motion:reduce){html body #ma-gestion-web .mg-orbit .mg-module{animation:none!important}}
+</style>
 </body></html>
