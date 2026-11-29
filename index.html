@@ -185,14 +185,14 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:26px 16px}
   <a class="cloud-visual cloud-sphere-visual" href="https://mon-nuage.rodolphetorrestirado.com/" target="_blank" rel="noopener" aria-label="Découvrir Mon Nuage et ses sept univers">
     <svg class="cloud-sphere-art" viewBox="0 0 700 440" role="img" aria-label="Une grande sphère centrale entourée de sept petites sphères">
       <defs>
-        <radialGradient id="orbCore" cx="32%" cy="24%" r="76%"><stop offset="0" stop-color="#f8ffff"/><stop offset=".18" stop-color="#8cf6ff"/><stop offset=".48" stop-color="#327dff"/><stop offset=".78" stop-color="#3925a8"/><stop offset="1" stop-color="#100c38"/></radialGradient>
+        <radialGradient id="orbCore" cx="32%" cy="24%" r="76%"><stop offset="0" stop-color="#fff5ff"/><stop offset=".18" stop-color="#ffb5e5"/><stop offset=".48" stop-color="#d34bd5"/><stop offset=".78" stop-color="#7029a8"/><stop offset="1" stop-color="#24103d"/></radialGradient>
         <radialGradient id="orbA" cx="30%" cy="25%"><stop stop-color="#fff"/><stop offset=".25" stop-color="#b9faff"/><stop offset=".7" stop-color="#24b8ff"/><stop offset="1" stop-color="#1742a5"/></radialGradient>
         <radialGradient id="orbB" cx="30%" cy="25%"><stop stop-color="#fff"/><stop offset=".28" stop-color="#ffd4ff"/><stop offset=".72" stop-color="#bc52ff"/><stop offset="1" stop-color="#4a167f"/></radialGradient>
         <radialGradient id="orbC" cx="30%" cy="25%"><stop stop-color="#fff"/><stop offset=".28" stop-color="#bfffe8"/><stop offset=".72" stop-color="#18d5b1"/><stop offset="1" stop-color="#075c71"/></radialGradient>
         <filter id="orbGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
       </defs>
-      <ellipse cx="350" cy="220" rx="270" ry="152" fill="none" stroke="#62eaff" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="4 10" transform="rotate(-16 350 220)"/>
-      <ellipse cx="350" cy="220" rx="220" ry="178" fill="none" stroke="#cf73ff" stroke-opacity=".34" stroke-width="1.5" stroke-dasharray="3 12" transform="rotate(32 350 220)"/>
+      <g class="orbit-ring orbit-ring-one"><ellipse cx="350" cy="220" rx="270" ry="152" fill="none" stroke="#62eaff" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="4 10" transform="rotate(-16 350 220)"/></g>
+      <g class="orbit-ring orbit-ring-two"><ellipse cx="350" cy="220" rx="220" ry="178" fill="none" stroke="#cf73ff" stroke-opacity=".34" stroke-width="1.5" stroke-dasharray="3 12" transform="rotate(32 350 220)"/></g>
       <g class="orbit-mini" filter="url(#orbGlow)">
         <circle cx="350" cy="48" r="32" fill="url(#orbA)"/><circle cx="520" cy="105" r="27" fill="url(#orbB)"/>
         <circle cx="566" cy="250" r="31" fill="url(#orbC)"/><circle cx="440" cy="378" r="26" fill="url(#orbA)"/>
@@ -370,8 +370,8 @@ html,body{background:radial-gradient(ellipse at 12% 0%,rgba(0,197,255,.2),transp
 .mg-preview{background:radial-gradient(ellipse at 50% 0%,rgba(58,220,255,.18),transparent 62%),linear-gradient(145deg,#0a1430,#171344)!important;border-color:#7560d8!important}
 .mg-preview .mock{background:#070e25!important;border-color:#4c65ae!important}
 .mg-preview .mock .ms span,.mg-preview .mock .mg span{background:linear-gradient(145deg,#111e43,#20194c)!important;border-color:#4b5e9d!important;color:#e8f4ff!important}
-.mg-original-visual{display:block;width:100%;max-width:620px;margin:6px auto 10px;overflow:hidden;border:1px solid rgba(118,228,255,.58);border-radius:18px;background:#070e25;box-shadow:0 0 26px rgba(51,210,255,.18),0 12px 30px rgba(0,0,0,.3)}
-.mg-original-visual img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;background:#070e25}
+.mg-original-visual{display:block;width:fit-content;max-width:100%;margin:6px auto 10px;padding:0;overflow:hidden;border:1px solid rgba(118,228,255,.58);border-radius:12px;background:#070e25;box-shadow:0 0 26px rgba(51,210,255,.18),0 12px 30px rgba(0,0,0,.3)}
+.mg-original-visual img{display:block;width:auto;height:auto;max-width:100%;max-height:300px;margin:0;object-fit:contain;background:#070e25}
 .mg-preview-note{color:#c3d6f7!important}
 .mg-module{background:linear-gradient(145deg,#101b42,#21174b 62%,#0b2b48)!important;border-color:#4b5ca1!important}
 .mg-module small{color:#b6c8ec!important}
@@ -384,4 +384,46 @@ input,textarea,select,.field input{background:#080f27!important;color:#f2f6ff!im
 .cloud-sphere-art{animation:sphere-breathe 5s ease-in-out infinite}
 @media(max-width:850px){.cloud-visual{min-height:260px}.mg-original-visual img{max-height:240px}}
 @media(prefers-reduced-motion:reduce){.orbit-mini,.cloud-sphere-art{animation:none!important}}
-</style></body></html>
+</style>
+<style id="gopro-requested-local-adjustments">
+/* Cadre d'accueil : fond GoPro sombre, sans toucher au logo */
+.hero-main{background:linear-gradient(135deg,#030b18 0%,#071a32 58%,#0a2b49 100%)!important;border-bottom:1px solid #18577f!important}
+.hero-quote{color:#f4f9ff!important}
+.hero-description{color:#d5e5f2!important}
+/* Mon Nuage : seule la grosse sphère change de couleur ; les deux orbites tournent en sens inverse */
+.orbit-ring{transform-box:view-box;transform-origin:350px 220px}
+.orbit-ring-one{animation:orbit-ring-forward 34s linear infinite}
+.orbit-ring-two{animation:orbit-ring-reverse 48s linear infinite}
+@keyframes orbit-ring-forward{to{transform:rotate(360deg)}}
+@keyframes orbit-ring-reverse{to{transform:rotate(-360deg)}}
+/* Ma Gestion Web : cadre ajusté au contour réel de l'image */
+.mg-original-visual{width:fit-content!important;max-width:100%!important;padding:0!important;border-radius:12px!important}
+.mg-original-visual img{width:auto!important;max-width:100%!important;height:auto!important;max-height:300px!important;object-fit:contain!important}
+/* Les modules remontent en arc doux pour occuper l'espace autour de l'aperçu */
+.mg-module{animation:mg-module-arc 5.2s ease-in-out infinite;will-change:transform}
+.mg-module:nth-of-type(1){animation-delay:-.1s}
+.mg-module:nth-of-type(2){animation-delay:-.35s}
+.mg-module:nth-of-type(3){animation-delay:-.6s}
+.mg-module:nth-of-type(4){animation-delay:-.85s}
+.mg-module:nth-of-type(5){animation-delay:-1.1s}
+.mg-module:nth-of-type(6){animation-delay:-1.35s}
+.mg-module:nth-of-type(7){animation-delay:-1.6s}
+.mg-module:nth-of-type(8){animation-delay:-1.85s}
+.mg-module:nth-of-type(9){animation-delay:-2.1s}
+.mg-module:nth-of-type(10){animation-delay:-2.35s}
+.mg-module:nth-of-type(11){animation-delay:-2.6s}
+.mg-module:nth-of-type(12){animation-delay:-2.85s}
+.mg-module:nth-of-type(13){animation-delay:-3.1s}
+.mg-module:nth-of-type(14){animation-delay:-3.35s}
+@keyframes mg-module-arc{0%,100%{transform:translate(0,0)}25%{transform:translate(-5px,-10px)}50%{transform:translate(0,-21px)}75%{transform:translate(5px,-10px)}}
+/* Contact : fond foncé GoPro et textes contrastés */
+#contact.contact-section{background:linear-gradient(145deg,#050b1b,#10143b 58%,#07182c)!important;border:1px solid rgba(89,224,255,.28)!important;border-radius:24px!important}
+#contact.contact-section h2{color:#f5f8ff!important}
+#contact.contact-section .sub,#contact.contact-section p{color:#d9e4f6!important}
+#contact.contact-section .box{background:linear-gradient(145deg,#0b1530,#15133d)!important;border:1px solid #52619a!important;color:#f5f8ff!important}
+#contact.contact-section .box a{color:#fff!important}
+@media(prefers-reduced-motion:reduce){
+.orbit-ring-one,.orbit-ring-two,.mg-module{animation:none!important;will-change:auto!important}
+}
+</style>
+</body></html>
