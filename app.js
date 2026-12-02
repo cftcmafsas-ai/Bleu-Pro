@@ -1,10 +1,10 @@
 (function(){
   function setup(){
     var login='https://mon-univers.rodolphetorrestirado.com/?connexion=1';
-    var signup='https://mon-univers.rodolphetorrestirado.com/inscription.html';
+    var signup='https://mon-univers.rodolphetorrestirado.com/';
     var access=document.getElementById('acces');
     if(access){
-      access.innerHTML='<h2>Votre espace Ma Gestion Web</h2><p class="sub">Retrouvez vos clients, devis, factures et rendez-vous dans votre application de gestion.</p><div class="box bp-access-card"><p>Un seul compte : celui de Mon Univers.</p><p><a class="btn" href="'+login+'">Accéder à Ma Gestion Web</a></p><p class="sub">Connexion ou création de compte sur Ma Gestion Web.</p></div>';
+      access.innerHTML='<h2>Votre espace GoPro</h2><p class="sub">Retrouvez vos services et vos outils professionnels dans votre environnement central.</p><div class="box bp-access-card"><p>Un seul compte : celui de Mon Univers.</p><p><a class="btn" href="https://mon-univers.rodolphetorrestirado.com/applications.html">Accéder à GoPro depuis Mon Univers</a></p><p class="sub">Votre accès est piloté par Mon Univers.</p></div>';
     }
     var hero=document.getElementById('accueil');
     if(hero)hero.querySelectorAll('a[href="#acces"]').forEach(function(a){a.href=login;a.textContent='Se connecter à Mon Univers';});
@@ -22,12 +22,12 @@
       card.setAttribute('aria-label','Mon espace Ma Gestion Web');
       var close=card.querySelector('[data-close-account]');
       var title=document.createElement('h2');title.id='bp-espace-title';title.textContent='Mon espace GoPro';
-      var intro=document.createElement('p');intro.textContent='Votre accès professionnel est centralisé dans Mon Univers.';
-      var help=document.createElement('p');help.textContent='Utilisez votre compte Mon Univers habituel.';
+      var intro=document.createElement('p');intro.textContent='Votre espace GoPro et ses accès sont centralisés dans Mon Univers.';
+      var help=document.createElement('p');help.textContent='Utilisez votre compte Mon Univers habituel pour accéder à GoPro.';
       var links=document.createElement('div');links.className='bp-portal-links';
-      var signIn=document.createElement('a');signIn.className='btn';signIn.href=login;signIn.textContent='Se connecter avec Mon Univers';
-      var caption=document.createElement('p');caption.textContent='Vous n’avez pas encore de compte ?';
-      var signUp=document.createElement('a');signUp.className='btn bp-signup';signUp.href=signup;signUp.textContent='Créer mon compte dans Mon Univers';
+      var signIn=document.createElement('a');signIn.className='btn';signIn.href=login;signIn.textContent='Accéder à GoPro depuis Mon Univers';
+      var caption=document.createElement('p');caption.textContent='Votre compte est géré dans Mon Univers.';
+      var signUp=document.createElement('a');signUp.className='btn bp-signup';signUp.href=signup;signUp.textContent='Gérer mon compte dans Mon Univers';
       links.append(signIn,caption,signUp);
       var note=document.createElement('p');note.className='sub';note.textContent='La création et la connexion de votre compte se font uniquement dans Mon Univers.';
       card.replaceChildren();if(close)card.append(close);card.append(title,intro,help,links,note);
