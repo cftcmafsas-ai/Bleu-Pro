@@ -17,9 +17,9 @@
     var toggle=document.getElementById('account-toggle');
     var modal=document.getElementById('account-modal');
     var card=modal?.querySelector('.modal-card');
-    if(toggle){toggle.setAttribute('aria-label','Ouvrir Mon espace Ma Gestion Web');toggle.setAttribute('aria-controls','account-modal');}
+    if(toggle){toggle.setAttribute('aria-label','Ouvrir Mon espace GoPro');toggle.setAttribute('aria-controls','account-modal');}
     if(card){
-      card.setAttribute('aria-label','Mon espace Ma Gestion Web');
+      card.setAttribute('aria-label','Mon espace GoPro');
       var close=card.querySelector('[data-close-account]');
       var title=document.createElement('h2');title.id='bp-espace-title';title.textContent='Mon espace GoPro';
       var intro=document.createElement('p');intro.textContent='Votre espace GoPro et ses accès sont centralisés dans Mon Univers.';
