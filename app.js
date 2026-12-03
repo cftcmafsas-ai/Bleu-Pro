@@ -25,7 +25,7 @@
       var intro=document.createElement('p');intro.textContent='Bienvenue dans votre espace GoPro.';
       var help=document.createElement('p');help.textContent='Utilisez votre accès habituel pour continuer.';
       var links=document.createElement('div');links.className='bp-portal-links';
-      var signIn=document.createElement('a');signIn.className='btn';signIn.href=login;signIn.textContent='Accéder à GoPro depuis Mon Univers';
+      var signIn=document.createElement('a');signIn.className='btn';signIn.href=login;signIn.textContent='Se connecter';
       var caption=document.createElement('p');caption.textContent='';
       var signUp=document.createElement('a');signUp.className='btn bp-signup';signUp.href=signup;signUp.textContent='Créer ou gérer mon compte';
       links.append(signIn,caption,signUp);
